@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>[Your Name] — Web Developer</title>
+  <meta name="description" content="Portfolio of [Your Name], Web Developer with 2 years experience. React, Node.js, JavaScript, responsive design, UI/UX." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#hero">[YourName]</a>
+      <nav class="nav" id="nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#certs">Certs</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="btn ghost" aria-label="Toggle theme">🌙</button>
+        <a class="btn primary" href="resume.pdf" download>Download Resume</a>
+        <button id="menuBtn" class="btn ghost mobile-only" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Hi, I’m <span class="accent">[Your Name]</span></h1>
+          <p class="lead">
+            I build accessible, high-performance web experiences with a focus on modern JavaScript and clean design.
+            2 years of professional experience — React, Node.js, responsive UI, and performance optimization.
+          </p>
+
+          <div class="hero-ctas">
+            <a class="btn primary" href="#projects">View My Work</a>
+            <a class="btn outline" href="#contact">Hire Me</a>
+            <a class="btn subtle" href="mailto:your.email@example.com">your.email@example.com</a>
+          </div>
+
+          <ul class="quick-stats">
+            <li><strong>2+</strong> years experience</li>
+            <li><strong>10+</strong> projects</li>
+            <li><strong>Remote</strong> & onsite</li>
+          </ul>
+        </div>
+
+        <div class="hero-card">
+          <div class="portrait">
+            <!-- Replace with your image -->
+            <img src="https://via.placeholder.com/360x360.png?text=Your+Photo" alt="[Your Name] portrait" />
+          </div>
+
+          <div class="contact-mini">
+            <div><strong>Location</strong><span>City, Country</span></div>
+            <div><strong>Role</strong><span>Front-end / Full-stack Dev</span></div>
+            <div><strong>Availability</strong><span>Open to work</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>
+          I’m a web developer who likes to bridge the gap between beautiful design and solid engineering.
+          I write maintainable code and ship interfaces that are performant and accessible.
+        </p>
+
+        <div class="about-grid">
+          <div>
+            <h3>Approach</h3>
+            <ul>
+              <li>User-first UI & accessibility (a11y)</li>
+              <li>Component-driven development (React)</li>
+              <li>Performance & SEO-friendly architecture</li>
+              <li>Collaborative — I work well with designers & product managers</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Tools I use</h3>
+            <p>VS Code · Git · GitHub · Postman · Figma · Chrome DevTools · Vercel</p>
+            <h3>Languages</h3>
+            <p>HTML · CSS · JavaScript (ES6+) · TypeScript (familiar)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h4>Frontend</h4>
+            <p>React · Redux · Hooks · Tailwind · SASS · Responsive & semantic HTML</p>
+            <div class="skill-bars">
+              <div class="bar"><span style="--pct:85%">React — 85%</span></div>
+              <div class="bar"><span style="--pct:88%">HTML/CSS — 88%</span></div>
+              <div class="bar"><span style="--pct:80%">JavaScript — 80%</span></div>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h4>Backend</h4>
+            <p>Node.js · Express · REST APIs · Authentication · MongoDB</p>
+            <div class="skill-bars">
+              <div class="bar"><span style="--pct:70%">Node.js — 70%</span></div>
+              <div class="bar"><span style="--pct:68%">Databases — 68%</span></div>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h4>UX & Tools</h4>
+            <p>Figma · basic design systems · accessibility checks · CI/CD basics</p>
+            <div class="skill-bars">
+              <div class="bar"><span style="--pct:75%">UI/UX — 75%</span></div>
+              <div class="bar"><span style="--pct:60%">Testing & CI — 60%</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Selected Projects</h2>
+        <p class="muted">A few projects that show my range — front-end, full-stack, and performance-focused work.</p>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <img src="https://via.placeholder.com/640x360.png?text=Taskify+Screenshot" alt="Taskify screenshot">
+            <div class="project-body">
+              <h3>Taskify — Task Management App</h3>
+              <p>Full-stack task tracker with JWT auth, drag-and-drop tasks, and responsive UI.</p>
+              <p class="meta"><strong>Tech:</strong> React · Node.js · MongoDB · Framer Motion</p>
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener">Live demo</a>
+                <a href="#" target="_blank" rel="noopener">GitHub</a>
+                <button class="btn small" data-project="taskify">Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <img src="https://via.placeholder.com/640x360.png?text=E-Commerce+Clone" alt="E-Commerce clone screenshot">
+            <div class="project-body">
+              <h3>E-Shop Product Page (Clone)</h3>
+              <p>Pixel-perfect frontend clone with animations and accessibility improvements.</p>
+              <p class="meta"><strong>Tech:</strong> React · CSS Grid · A11y</p>
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener">Live demo</a>
+                <a href="#" target="_blank" rel="noopener">GitHub</a>
+                <button class="btn small" data-project="eshop">Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <img src="https://via.placeholder.com/640x360.png?text=Portfolio+Website" alt="Portfolio screenshot">
+            <div class="project-body">
+              <h3>Personal Portfolio (This Site)</h3>
+              <p>Modern, responsive portfolio built with semantic HTML, CSS, and vanilla JS for accessibility.</p>
+              <p class="meta"><strong>Tech:</strong> HTML · CSS · JavaScript</p>
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener">Live demo</a>
+                <a href="#" target="_blank" rel="noopener">GitHub</a>
+                <button class="btn small" data-project="portfolio">Details</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section alt">
+      <div class="container">
+        <h2>Experience</h2>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <time>2024 – 2026</time>
+            <div>
+              <h3>Web Developer — <span class="muted">Company Name</span></h3>
+              <p>Worked on client-facing web apps. Improved performance, introduced component library, and implemented accessibility fixes.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <time>2023 – 2024</time>
+            <div>
+              <h3>Frontend Developer (Contract)</h3>
+              <p>Built landing pages and prototypes, collaborated directly with designers, and deployed using Vercel.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTS & TESTIMONIALS -->
+    <section id="certs" class="section">
+      <div class="container">
+        <h2>Certifications & Testimonials</h2>
+
+        <div class="certs-testimonials">
+          <div class="certs">
+            <ul>
+              <li>Frontend Web Dev — Coursera (2024)</li>
+              <li>React Advanced — Udemy (2023)</li>
+              <li>JavaScript Algorithms — freeCodeCamp (2023)</li>
+            </ul>
+          </div>
+
+          <div class="testimonials">
+            <blockquote>
+              “[Your Name] delivered the project on time with high quality. Great communicator and strong front-end developer.”
+              <footer>— Product Manager, Company</footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <h2>Contact</h2>
+        <p class="muted">Looking for a detail-oriented developer to join your team or a freelancer for your next project? Let's talk.</p>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Get in touch</h3>
+            <p>Email — <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+            <p>LinkedIn — <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener">linkedin.com/in/yourprofile</a></p>
+            <p>GitHub — <a href="https://github.com/yourusername" target="_blank" rel="noopener">github.com/yourusername</a></p>
+          </div>
+
+          <form id="contactForm" class="contact-form" method="POST" action="https://formspree.io/f/your-form-id">
+            <!-- Replace action with your Formspree endpoint or your server endpoint -->
+            <label>
+              <span>Name</span>
+              <input name="name" type="text" required />
+            </label>
+
+            <label>
+              <span>Email</span>
+              <input name="email" type="email" required />
+            </label>
+
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="6" required></textarea>
+            </label>
+
+            <div class="form-row">
+              <button type="submit" class="btn primary">Send Message</button>
+              <button type="button" id="clearBtn" class="btn ghost">Clear</button>
+            </div>
+
+            <p id="formNotice" class="muted small" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> [Your Name]. Built with ❤️ — Available for hire.</p>
+      <div class="social">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project modal (hidden by default) -->
+  <div id="projectModal" class="modal" aria-hidden="true" role="dialog" aria-label="Project details">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
